@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vsidx
+
+# Build / temp files
+bin/
+obj/
+*.log
+*.zip
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Large files / videos
+videos/
+*.mp4
+*.mov
+*.avi
+
+# Audio (optional — only if files are big)
+Audio/
+*.wav
